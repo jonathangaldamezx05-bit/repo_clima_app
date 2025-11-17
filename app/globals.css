@@ -1,0 +1,126 @@
+/* ======== Estilos globales ======== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #6db3f2, #1e69de);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ======== Contenedor principal ======== */
+
+main {
+  background: white;
+  width: 380px;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* ======== Título ======== */
+
+h1 {
+  margin-bottom: 20px;
+  color: #1e3a8a;
+}
+
+/* ======== Input ======== */
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #d4d4d8;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #2563eb;
+}
+
+/* ======== Botón ======== */
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+/* ======== Sección de clima ======== */
+
+#info-clima,
+[data-testid="info-clima"] {
+  background: #f1f5f9;
+  padding: 16px;
+  margin-top: 20px;
+  border-radius: 12px;
+  text-align: left;
+}
+
+#info-clima p,
+[data-testid="info-clima"] p {
+  margin-bottom: 8px;
+  font-size: 16px;
+  color: #1e293b;
+}
+
+/* ======== Mensaje de error ======== */
+
+[data-testid="mensaje-error"] {
+  margin-top: 12px;
+  color: #dc2626;
+  font-weight: bold;
+}
+.icono-clima {
+  font-size: 48px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+/* === Animación Fade-In para el icono === */
+
+.icono-clima {
+  font-size: 48px;
+  margin-bottom: 10px;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+  cursor: default;
+}
+
+/* Animación base */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Efecto hover suave */
+.icono-clima:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
